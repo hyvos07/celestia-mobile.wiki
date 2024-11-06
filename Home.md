@@ -5,3 +5,13 @@ Celestia is a Hoyoverse Official Merchandise E-Commerce that offers some product
 <br>
 
 > **Note:** <br> This is not an actual online shop for Hoyoverse Merchandise. <br>The mockup design on the banner was taken from [Tokopedia](https://tokopedia.com) Mobile App.
+
+<br>
+
+# 📝 Assignment
+**Nama**    : Daniel Liman<br>
+**NPM**     : 2306220753<br>
+**Kelas**   : PBP F
+
+| Tugas Sebelumnya: | [Tugas 7](https://github.com/hyvos07/celestia-mobile/wiki/Tugas-7) |
+|-|-|
